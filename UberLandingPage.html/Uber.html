@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uber Landing Page</title>
+
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root{
+      --max: 1100px;
+      --pad: clamp(12px, 2vw, 20px);
+      --radius: 16px;
+      --text: #111;
+      --muted: #333;
+      --black: #000;
+      --nav: #111;
+      --link: #0a66c2;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      color: var(--text);
+      line-height: 1.5;
+      background: #fff;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+
+    .container {
+      width: min(var(--max), 100%);
+      margin-inline: auto;
+      padding-inline: var(--pad);
+    }
+
+
+    .nav {
+      background: var(--nav);
+    }
+
+    .nav .container {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      padding-block: 14px;
+    }
+
+    .logo {
+      font-size: clamp(1.2rem, 1.2vw + 1rem, 1.6rem);
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: 0.2px;
+    }
+
+   
+    .head {
+      padding-block: clamp(18px, 3vw, 36px);
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: clamp(16px, 3vw, 32px);
+    }
+
+    .content {
+      flex: 1 1 420px;          
+      max-width: 620px;
+    }
+
+    .content h1 {
+      font-size: clamp(1.6rem, 2.2vw + 1rem, 3rem);
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+
+    .content p {
+      font-size: clamp(1rem, 0.6vw + 0.9rem, 1.125rem);
+      margin-bottom: 16px;
+      color: var(--muted);
+    }
+
+  
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 10px;
+      width: fit-content;
+      max-width: 100%;
+    }
+
+    .btn {
+      appearance: none;
+      border: 0;
+      border-radius: 12px;
+      padding: 12px 18px;
+      background: var(--black);
+      color: #fff;
+      font-weight: 700;
+      cursor: pointer;
+      width: fit-content;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      opacity: 0.96;
+    }
+
+    .btn:active {
+      transform: translateY(0px);
+    }
+
+   
+    .btn:focus-visible,
+    .link:focus-visible {
+      outline: 3px solid rgba(10,102,194,0.35);
+      outline-offset: 3px;
+      border-radius: 10px;
+    }
+
+    .link {
+      color: var(--link);
+      text-decoration: none;
+      font-size: 1rem;
+      display: inline-block;
+    }
+
+    .link:hover {
+      text-decoration: underline;
+    }
+
+    .media {
+      flex: 1 1 360px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .media img {
+      width: min(520px, 100%);
+      border-radius: var(--radius);
+      object-fit: cover;
+    }
+
+  
+    @media (max-width: 900px) {
+      .hero {
+        flex-wrap: wrap;
+      }
+      .content, .media {
+        flex: 1 1 100%;
+      }
+      .media {
+        justify-content: flex-start;
+      }
+      .media img {
+        width: 100%;
+        max-width: 680px;
+      }
+    }
+
+   
+    @media (max-width: 600px) {
+      .actions {
+        width: 100%;
+      }
+      .btn {
+        width: 100%;
+        text-align: center;
+      }
+
+ 
+    }
+
+ 
+    @media (max-width: 360px) {
+      .content h1 {
+        font-size: 1.45rem;
+      }
+      .btn {
+        padding: 12px 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+ 
+  <nav class="nav">
+    <div class="container">
+      <h2 class="logo">Uber</h2>
+    </div>
+  </nav>
+
+  <header class="head">
+    <div class="container">
+      <section class="hero">
+
+        <div class="content">
+          <h1><strong>Get in the driver's seat and get paid</strong></h1>
+          <p>Drive on the platform with the largest network of active riders</p>
+
+          <div class="actions">
+            <button class="btn">Sign up to drive</button>
+            https://www.w3schools.com
+              Learn more about driving and delivering
+            </a>
+          </div>
+        </div>
+
+        <div class="media">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHieU95B0wPoPAFi_KId9iqY2dl4xboc9AYQ&s"
+            alt="Uber driver"
+         y>
+</html>

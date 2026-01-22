@@ -1,0 +1,23 @@
+body{
+    background-color: lightblue;
+}
+
+.contact{
+    display: grid;
+    width: fit-content;
+    border: 10px solid grey;
+    margin: 33%;
+    
+
+
+}
+.contact.form{
+
+       display: grid;
+    width: fit-content;
+    border: 10px solid grey;
+    margin: 33%;
+}
+.span{
+   
+}
